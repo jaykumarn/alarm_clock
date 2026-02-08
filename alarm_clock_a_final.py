@@ -32,9 +32,9 @@ def alarm():
 		# Check whether set alarm is equal to current time or not
 		if current_time == set_alarm_time:
 			print("Time to Wake up")
-			# Playing sound
-			winsound.PlaySound("sound.wav",winsound.SND_ASYNC)
-			# Terminate the program
+			# Playing sound synchronously (waits for sound to finish)
+			winsound.PlaySound("sound.wav", winsound.SND_FILENAME)
+			# Terminate the program completely
 			import os
 			os._exit(0)
 

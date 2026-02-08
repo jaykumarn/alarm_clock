@@ -34,7 +34,7 @@ def alarm():
 			print("Time to Wake up")
 			# Playing sound
 			winsound.PlaySound("sound.wav",winsound.SND_ASYNC)
-			# Terminate the program completely
+			# Terminate the program
 			import os
 			os._exit(0)
 
